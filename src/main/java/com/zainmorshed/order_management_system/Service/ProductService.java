@@ -7,6 +7,9 @@ import com.zainmorshed.order_management_system.repository.ProductRepository;
 import java.util.List;
 import java.util.Optional;
 
+import org.springframework.stereotype.Service;
+
+@Service
 public class ProductService {
     
     private final ProductRepository productRepository;

@@ -1,9 +1,14 @@
 package com.zainmorshed.order_management_system.entity;
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 
 
-@Entity
+@Entity // tells JPA that this class represents a db entity
 public class Product {
+    @Id //identifies primary key
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // tells JPA how to generate primary key values
     private Long id;
     private String name;
     private double price;
